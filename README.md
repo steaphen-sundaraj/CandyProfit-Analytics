@@ -230,6 +230,11 @@ The interactive Streamlit dashboard makes the findings easier to explore and com
 ## 👨‍💻 Author
 
 **Steaphen Sundaraj**
+## 🚀 Live Dashboard
+
+Explore the interactive CandyProfit Analytics dashboard:
+
+[Open Live Dashboard](PASTE_YOUR_STREAMLIT_URL_HERE)
 
 **Project:** CandyProfit Analytics
 
