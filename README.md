@@ -89,11 +89,11 @@ The geographic summary covers two countries, seven regions, 59 state/province ju
 
 ### Gross Profit Pareto Analysis
 
-![Gross Profit Pareto](outputs/pareto_chart.png)
+![Gross Profit Pareto](CandyProfit-Analytics/outputs/pareto_chart.png)
 
 ### Revenue Pareto Analysis
 
-![Revenue Pareto](outputs/revenue_pareto_chart.png)
+![Revenue Pareto](CandyProfit-Analytics/outputs/revenue_pareto_chart.png)
 
 ## 💻 Interactive Streamlit Dashboard
 
