@@ -1,0 +1,1 @@
+# CandyProfit Analytics Research Report\n\n## 1. Introduction\nTo be completed.\n\n## 2. Problem Statement\nTo be completed from the Unified Mentor project guidelines.\n\n## 3. Methodology\nTo be completed.\n

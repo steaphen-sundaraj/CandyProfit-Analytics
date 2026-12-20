@@ -1,0 +1,18 @@
+Metric,Value
+Total Records,10194
+Missing Order Dates,0
+Missing Ship Dates,0
+Valid Order Dates,10194
+Valid Ship Dates,10194
+Valid Shipping Durations,10194
+Order ID Year Mismatches,10194
+Negative Shipping Durations,0
+Shipping Durations Above 30 Days,10194
+Minimum Shipping Days,904
+Maximum Shipping Days,1642
+Average Shipping Days,1320.8418677653522
+Median Shipping Days,1274.0
+Order Date Start,2024-01-02 00:00:00
+Order Date End,2025-12-31 00:00:00
+Ship Date Start,2026-06-30 00:00:00
+Ship Date End,2030-06-28 00:00:00
