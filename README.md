@@ -230,11 +230,13 @@ The interactive Streamlit dashboard makes the findings easier to explore and com
 ## 👨‍💻 Author
 
 **Steaphen Sundaraj**
-## 🚀 Live Dashboard
+## ## 🚀 Live Interactive Dashboard
 
-Explore the interactive CandyProfit Analytics dashboard:
+Explore the deployed CandyProfit Analytics dashboard:
 
-[Open Live Dashboard](PASTE_YOUR_STREAMLIT_URL_HERE)
+**[Open Live Dashboard](https://candyprofit-analytics-givnwzr4jkyceyzkfgwsu3.streamlit.app/)**
+
+Built using Python, Streamlit, Pandas and Plotly to analyse product profitability, gross margins, revenue performance and business insights.
 
 **Project:** CandyProfit Analytics
 
