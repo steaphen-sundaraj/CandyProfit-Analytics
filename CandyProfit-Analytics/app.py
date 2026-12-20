@@ -694,6 +694,7 @@ st.caption(
 )
 
 
+
 # ============================================================
 # 9. DIVISION PERFORMANCE
 # ============================================================
@@ -708,7 +709,6 @@ left, right = st.columns(2)
 with left:
     st.subheader("Revenue Contribution vs Profit Contribution")
 
-    # Grouped bars make revenue and profit contribution easier to compare.
     fig, ax = plt.subplots(figsize=(8, 4.8))
     positions = range(len(division))
     bar_width = 0.36
@@ -719,12 +719,14 @@ with left:
         width=bar_width,
         label="Revenue contribution"
     )
+
     ax.bar(
         [p + bar_width / 2 for p in positions],
         division["Profit_Contribution_Percent"],
         width=bar_width,
         label="Profit contribution"
     )
+
     ax.set_xticks(list(positions))
     ax.set_xticklabels(division["Division"], rotation=0)
     ax.set_ylabel("Contribution (%)")
@@ -732,60 +734,145 @@ with left:
     ax.set_title("Revenue vs Profit Contribution by Division")
     ax.legend()
     ax.grid(axis="y", alpha=0.25)
+
     fig.tight_layout()
     st.pyplot(fig, use_container_width=True)
     plt.close(fig)
+
 
 with right:
     st.subheader("Average Product Margin by Division")
 
-    # A horizontal chart keeps every division label visible, including Sugar.
     margin_chart = division.sort_values(
-        "Average_Product_Margin_Percent", ascending=True
+        "Average_Product_Margin_Percent",
+        ascending=True
     )
+
     fig, ax = plt.subplots(figsize=(8, 4.8))
+
     ax.barh(
         margin_chart["Division"],
         margin_chart["Average_Product_Margin_Percent"]
     )
+
     ax.set_xlabel("Average product gross margin (%)")
     ax.set_title("Average Product Margin by Division")
     ax.grid(axis="x", alpha=0.25)
+
     fig.tight_layout()
     st.pyplot(fig, use_container_width=True)
     plt.close(fig)
 
+
+# ------------------------------------------------------------
+# MARGIN DISTRIBUTION BY DIVISION
+# Compatible with older and newer Matplotlib versions
+# ------------------------------------------------------------
+
 st.subheader("Margin Distribution by Division")
+
 fig, ax = plt.subplots(figsize=(9, 4.5))
+
+box_labels = sorted(product["Division"].unique())
+
 box_data = [
     product.loc[
         product["Division"] == division_name,
         "Gross_Margin_Percent"
     ].dropna().values
-    for division_name in sorted(product["Division"].unique())
+    for division_name in box_labels
 ]
-box_labels = sorted(product["Division"].unique())
-if any(len(values) for values in box_data):
-    ax.boxplot(box_data, labels=box_labels, showmeans=True)
+
+valid_data = [
+    (values, label)
+    for values, label in zip(box_data, box_labels)
+    if len(values) > 0
+]
+
+if valid_data:
+
+    valid_box_data = [item[0] for item in valid_data]
+    valid_box_labels = [item[1] for item in valid_data]
+
+    ax.boxplot(
+        valid_box_data,
+        showmeans=True
+    )
+
+    # Set category labels separately to avoid Matplotlib
+    # labels / tick_labels version compatibility issues.
+    ax.set_xticks(
+        range(1, len(valid_box_labels) + 1)
+    )
+
+    ax.set_xticklabels(
+        valid_box_labels
+    )
+
     ax.set_ylabel("Gross margin (%)")
-    ax.set_title("Product Gross Margin Distribution Across Divisions")
-    ax.grid(axis="y", alpha=0.25)
+
+    ax.set_title(
+        "Product Gross Margin Distribution Across Divisions"
+    )
+
+    ax.grid(
+        axis="y",
+        alpha=0.25
+    )
+
     fig.tight_layout()
-    st.pyplot(fig, use_container_width=True)
+
+    st.pyplot(
+        fig,
+        use_container_width=True
+    )
+
+else:
+    st.info(
+        "Not enough data to display the margin distribution."
+    )
+
 plt.close(fig)
 
+
+# ------------------------------------------------------------
+# DIVISION PERFORMANCE TABLE
+# ------------------------------------------------------------
+
 division_display_columns = [
-    "Division", "Total_Sales", "Total_Gross_Profit", "Gross_Margin_Percent"
+    "Division",
+    "Total_Sales",
+    "Total_Gross_Profit",
+    "Gross_Margin_Percent"
 ]
-division_table = division.loc[:, division_display_columns].round(2).rename(columns={
-    "Total_Sales": "Revenue ($)",
-    "Total_Gross_Profit": "Gross profit ($)",
-    "Gross_Margin_Percent": "Gross margin (%)"
-})
-division_table["Revenue ($)"] = division_table["Revenue ($)"].map(lambda value: f"${value:,.2f}")
-division_table["Gross profit ($)"] = division_table["Gross profit ($)"].map(lambda value: f"${value:,.2f}")
-division_table["Gross margin (%)"] = division_table["Gross margin (%)"].map(lambda value: f"{value:.2f}%")
+
+division_table = (
+    division.loc[:, division_display_columns]
+    .round(2)
+    .rename(columns={
+        "Total_Sales": "Revenue ($)",
+        "Total_Gross_Profit": "Gross profit ($)",
+        "Gross_Margin_Percent": "Gross margin (%)"
+    })
+)
+
+division_table["Revenue ($)"] = (
+    division_table["Revenue ($)"]
+    .map(lambda value: f"${value:,.2f}")
+)
+
+division_table["Gross profit ($)"] = (
+    division_table["Gross profit ($)"]
+    .map(lambda value: f"${value:,.2f}")
+)
+
+division_table["Gross margin (%)"] = (
+    division_table["Gross margin (%)"]
+    .map(lambda value: f"{value:.2f}%")
+)
+
 st.table(division_table)
+
 
 
 # ============================================================
