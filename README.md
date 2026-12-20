@@ -48,10 +48,13 @@ Instead of looking only at total sales, this project examines product costs, gro
 ## 🔍 Analysis Performed
 
 ### 1. Data Cleaning and Validation
+
 Prepared the original dataset by checking missing values, data types, dates and required columns. Separate validated and analysis-ready datasets are generated to support reliable analysis.
 
 ### 2. Product Profitability Analysis
+
 Calculated:
+
 - Total sales
 - Total units sold
 - Total cost
@@ -63,17 +66,21 @@ Calculated:
 - Product rankings
 
 ### 3. Pareto Analysis
+
 Used the Pareto principle to understand how much of the business result comes from a small number of products.
 
 The analysis shows that five products contribute approximately 92.88% of revenue and 95.06% of gross profit.
 
 ### 4. Cost and Sales Analysis
+
 Examined the relationship between product sales and costs to understand their effect on profitability.
 
 ### 5. Time-Based Analysis
+
 Included date-quality checks, yearly sales analysis, monthly margin analysis and margin-volatility calculations.
 
 ### 6. Geographic Analysis
+
 Analysed sales and profitability across countries, regions, states and cities.
 
 The geographic summary covers two countries, seven regions, 59 state/province jurisdictions and 616 cities.
@@ -88,19 +95,31 @@ The geographic summary covers two countries, seven regions, 59 state/province ju
 
 ![Revenue Pareto](outputs/revenue_pareto_chart.png)
 
-## 💻 Interactive Dashboard
+## 💻 Interactive Streamlit Dashboard
 
 The Streamlit dashboard brings the different analyses together in one application.
 
-It includes:
-- Business performance metrics.
+**Dashboard features include:**
+
+- Business performance KPI metrics.
 - Product profitability comparisons.
+- Product ranking and drill-down analysis.
 - Revenue and gross-profit analysis.
 - Pareto visualisations.
-- Division performance.
+- Division performance comparisons.
 - Cost and margin analysis.
 - Geographic performance analysis.
-- Interactive filtering and data exploration.
+- Factory locations and product-factory mapping.
+- Interactive filters for exploring business data.
+- Downloadable analysis results.
+
+### Dashboard Preview
+
+Add your latest dashboard screenshot here after saving it inside the repository.
+
+Example:
+
+`![CandyProfit Analytics Dashboard](screenshots/dashboard.png)`
 
 ## 📁 Project Structure
 
@@ -155,7 +174,7 @@ cd CandyProfit-Analytics/CandyProfit-Analytics
 ### Step 3: Create a virtual environment
 
 ```bash
-python -m venv venv
+python -m venv .venv
 ```
 
 ### Step 4: Activate the environment
@@ -163,7 +182,7 @@ python -m venv venv
 Windows PowerShell:
 
 ```powershell
-.\venv\Scripts\Activate.ps1
+.\.venv\Scripts\Activate.ps1
 ```
 
 ### Step 5: Install dependencies
@@ -179,6 +198,18 @@ streamlit run app.py
 ```
 
 Open the local URL displayed in the terminal to explore the dashboard.
+
+## 🌐 Deployment
+
+The project can be deployed using Streamlit Community Cloud.
+
+1. Sign in using your GitHub account.
+2. Select the CandyProfit Analytics repository.
+3. Choose the `main` branch.
+4. Select the correct `app.py` file path.
+5. Deploy the application.
+
+**Live Dashboard:** Add the public Streamlit application URL here after deployment.
 
 ## 💡 Key Business Insights
 
