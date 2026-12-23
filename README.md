@@ -6,7 +6,7 @@ This project analyses product-level sales, costs, gross profit and profit margin
 
 The project combines data cleaning, exploratory data analysis, profitability calculations, Pareto analysis, cost analysis and geographic analysis through an interactive Streamlit dashboard.
 
-**Project Repository:** [CandyProfit Analytics](https://github.com/steaphen-sundaraj/CandyProfit-Analytics)
+**Project Repository:** [CandyProfit Analytics](https://github.com/steaphen-sundaraj/Product-Line-Profitability-Margin-Performance-Analysis)
 
 ---
 
@@ -136,40 +136,38 @@ The project includes an interactive Streamlit dashboard that brings the differen
 
 ### Live Dashboard
 
-[Open the Product Line Profitability & Margin Performance Dashboard](https://candyprofit-analytics-givnwzr4jkyceyzkfgwsu3.streamlit.app/)
+[Open the Product Line Profitability & Margin Performance Dashboard](https://candyprofit-margin-analysis.streamlit.app/)
 
 ## 8. Project Structure
 
 ```text
-CandyProfit-Analytics/
+Product-Line-Profitability-Margin-Performance-Analysis/
 │
+├── .devcontainer/
+├── data/
+├── modules/
+├── outputs/
+├── reports/
+├── research/
+├── app.py
 ├── README.md
-│
-└── CandyProfit-Analytics/
-    ├── app.py
-    ├── requirements.txt
-    │
-    ├── data/
-    ├── modules/
-    ├── outputs/
-    ├── reports/
-    └── research/
+├── requirements.txt
+└── .gitignore
 ```
 
 *This is a simplified project structure. Refer to the repository for the complete list of files and folders.*
-
 ## 9. How to Run the Project
 
 ### Step 1: Clone the repository
 
 ```bash
-git clone https://github.com/steaphen-sundaraj/CandyProfit-Analytics.git
+git clone https://github.com/steaphen-sundaraj/Product-Line-Profitability-Margin-Performance-Analysis.git
 ```
 
 ### Step 2: Open the project directory
 
 ```bash
-cd "CandyProfit-Analytics"
+cd "Product-Line-Profitability-Margin-Performance-Analysis"
 ```
 
 ### Step 3: Create a virtual environment
@@ -224,6 +222,7 @@ GitHub: [steaphen-sundaraj](https://github.com/steaphen-sundaraj)
 
 ---
 
-**Project Repository:** [CandyProfit Analytics](https://github.com/steaphen-sundaraj/CandyProfit-Analytics)
+**Project Repository:** [CandyProfit Analytics](https://github.com/steaphen-sundaraj/Product-Line-Profitability-Margin-Performance-Analysis)
 
-**Live Dashboard:** [Product Line Profitability & Margin Performance Analysis](https://candyprofit-analytics-givnwzr4jkyceyzkfgwsu3.streamlit.app/)
+**Live Dashboard:** [Product Line Profitability & Margin Performance Analysis](https://candyprofit-margin-analysis.streamlit.app/)
+
