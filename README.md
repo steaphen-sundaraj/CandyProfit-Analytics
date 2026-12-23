@@ -108,11 +108,11 @@ The geographic analysis covers:
 
 ### Gross Profit Pareto Analysis
 
-![Gross Profit Pareto](CandyProfit-Analytics/outputs/pareto_chart.png)
+![Gross Profit Pareto](outputs/pareto_chart.png)
 
 ### Revenue Pareto Analysis
 
-![Revenue Pareto](CandyProfit-Analytics/outputs/revenue_pareto_chart.png)
+![Revenue Pareto](outputs/revenue_pareto_chart.png)
 
 *These images require the corresponding chart files to be present at the specified repository paths.*
 
@@ -169,7 +169,7 @@ git clone https://github.com/steaphen-sundaraj/CandyProfit-Analytics.git
 ### Step 2: Open the project directory
 
 ```bash
-cd CandyProfit-Analytics/CandyProfit-Analytics
+cd "CandyProfit-Analytics"
 ```
 
 ### Step 3: Create a virtual environment
