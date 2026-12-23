@@ -6,7 +6,7 @@ This project analyses product-level sales, costs, gross profit and profit margin
 
 The project combines data cleaning, exploratory data analysis, profitability calculations, Pareto analysis, cost analysis and geographic analysis through an interactive Streamlit dashboard.
 
-**Project Repository:** [CandyProfit Analytics](https://github.com/steaphen-sundaraj/Product-Line-Profitability-Margin-Performance-Analysis)
+**Project Repository:** [Product Line Profitability & Margin Performance Analysis](https://github.com/steaphen-sundaraj/Product-Line-Profitability-Margin-Performance-Analysis)
 
 ---
 
@@ -222,7 +222,8 @@ GitHub: [steaphen-sundaraj](https://github.com/steaphen-sundaraj)
 
 ---
 
-**Project Repository:** [CandyProfit Analytics](https://github.com/steaphen-sundaraj/Product-Line-Profitability-Margin-Performance-Analysis)
+**Project Repository:** [Product Line Profitability & Margin Performance Analysis](https://github.com/steaphen-sundaraj/Product-Line-Profitability-Margin-Performance-Analysis)
 
 **Live Dashboard:** [Product Line Profitability & Margin Performance Analysis](https://candyprofit-margin-analysis.streamlit.app/)
+
 
